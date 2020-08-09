@@ -6,10 +6,10 @@ built using the fantastic [[`requests`]](https://pypi.org/project/requests/) lib
 
 ## Quick links
 
-* [[API reference]](api.md)
+* [[API reference]](api)
 * [[Basic usage example]](https://github.com/codemicro/pyourls3/tree/master/examples/example.py)
-* [[Getting started]](start.md)
-* [[Contributing]](contributing.md)
+* [[Getting started]](start)
+* [[Contributing]](contributing)
 
 ## Project layout
 
